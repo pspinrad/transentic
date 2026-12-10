@@ -4,7 +4,7 @@ A desktop app (Electron) that transcribes an audio or video file and renders
 the transcript with per-word text styling driven by clause-level sentiment/
 expression analysis, run entirely locally.
 
-https://github.com/user-attachments/assets/505d3d7c-7d5a-4235-ab27-8fa3a0867109
+<img width="1905" height="1335" alt="embedded-video" src="https://github.com/user-attachments/assets/c89a9db1-d16d-431b-aeb7-29ca9bc0f63a" />
 
 ## Architecture
 
