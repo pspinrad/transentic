@@ -1,4 +1,4 @@
-# Transentic: Transcription with Feeling
+# Transentic: Transcription with Feeling 
 
 A desktop app (Electron) that transcribes an audio or video file and renders
 the transcript with per-word text styling driven by clause-level sentiment/
